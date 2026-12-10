@@ -1,0 +1,4 @@
+ShopSphere local demo image assets:
+- hero-banner.jpg: generated storefront hero visual
+- products/*.jpg: generated illustrative product catalogue photos
+These are bundled locally so the demo does not require third-party image URLs.
